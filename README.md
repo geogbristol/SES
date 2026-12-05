@@ -42,7 +42,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | 9    |16/11/2026 |FRY G.06      |*SES x PE session*: [Prince Guma](https://www.polis.cam.ac.uk/people/prince-guma): Geographies of Everyday Digital Infrastructuring: The Nairobi Experiment   ||Y |
 | 10    |23/11/2026  *(Note this is on Wednesday)*|FRY 2.41/G.09/Hepple      |*+Lab x SES session*: [Gregory Randolph](https://planning.gatech.edu/people/gregory-randolph): [Urbanization from Within](https://global.oup.com/academic/product/urbanization-from-within-9780197769089?cc=gb&lang=en&)   ||Y |
 | 11    |30/11/2026 |FRY G.06      |[James Duminy](https://www.bristol.ac.uk/people/person/James-Duminy-154b34ba-2712-48df-9d6f-31aa48751db4/)   ||Y |
-| 12    |07/12/2026 |FRY G.06      |TBC: [Sthembiso Mkhize](https://www.bristol.ac.uk/people/person/Sthembiso-Mkhize-24bc7012-9345-441e-8a84-861b7f5e08f5/): Thinking urban, imagining rural: the making of measurable categories for sex, gender and sexuality in South African social surveys   ||Y |
+| 12    |07/12/2026 |FRY G.06      | || |
 | TB1 AP    |14/12/2026 |FRY 2.41      |   || |
 | Winter holidays    |21/12/2026 |      |   || |
 | Winter holidays    |28/12/2026 |      |   || |
@@ -54,7 +54,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | 16    |08/02/2027 |FRY G.06/Peel        |TBC: *SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2)   || |
 | 17    |15/02/2027 |FRY G.06        |[Laurie Parsons](https://pure.royalholloway.ac.uk/en/persons/laurie-parsons/): [Climate Hegemony](https://press.lse.ac.uk/books/m/10.31389/lsepress.che)   || |
 | Consolidation week    |22/02/2027 |FRY G.06        |   || |
-| 19    |01/03/2027 |FRY G.06        |   || |
+| 19    |01/03/2027 |FRY G.06        |TBC: [Sthembiso Mkhize](https://www.bristol.ac.uk/people/person/Sthembiso-Mkhize-24bc7012-9345-441e-8a84-861b7f5e08f5/): Thinking urban, imagining rural: the making of measurable categories for sex, gender and sexuality in South African social surveys     || |
 | 20    |08/03/2027 |FRY G.06        |TBC: [Elia Apostolopoulou](https://profiles.imperial.ac.uk/e.apostolopoulou)   || |
 | 21    |15/03/2027 |FRY G.06       |   || |
 | SV    |22/03/2027 |      |   || |
