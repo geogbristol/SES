@@ -48,7 +48,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | Winter holidays    |28/12/2026 |      |   || |
 | Winter holidays    |04/01/2027 |      |   || |
 | TB2 PW    |11/01/2027 |      |   || |
-| 13    |18/01/2027 |FRY G.06        |TBC: Julie MacLeavy   || |
+| 13    |18/01/2027 |FRY G.06        |   || |
 | 14    |25/01/2027 |FRY G.06        |TBC: *SES x EiG session*: [Ewan Woodley](https://experts.exeter.ac.uk/20718-ewan-woodley)   || |
 | 15    |01/02/2027 |FRY G.06        |TBC: Shadma Ahmed   || |
 | 16    |08/02/2027 |FRY G.06/Peel        |TBC: *SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2)   || |
@@ -60,7 +60,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | SV    |22/03/2027 |      |   || |
 | SV    |29/03/2027 |      |   || |
 | SV    |05/04/2027 |      |   || |
-| 22    |12/04/2027 |FRY G.06        |   || |
+| 22    |12/04/2027 |FRY G.06        |TBC: Julie MacLeavy   || |
 | 23    |19/04/2027 |FRY G.06        |TBC: [Sarah Lockwood](https://humanities.uct.ac.za/idcppa/contacts/sarah-lockwood)   || |
 | 24    |26/04/2027 |FRY G.13 *(Note this is on Wednesday 2-4pm)*|TBC: *HC x SES session*: [Wesley L Attewell](https://geog.hku.hk/w-attewell)   || |
 | TB2 AP    |03/05/2027 |FRY 2.41      |   || |
