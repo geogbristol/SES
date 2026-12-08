@@ -60,7 +60,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | SV    |22/03/2027 |      |   || |
 | SV    |29/03/2027 |      |   || |
 | SV    |05/04/2027 |      |   || |
-| 22    |12/04/2027 |FRY G.06        |TBC: Julie MacLeavy   || |
+| 22    |12/04/2027 |FRY G.06        |TBC: [Julie MacLeavy](https://www.bristol.ac.uk/person/Julie-MacLeavy-be768aa8-6763-4913-a366-0adf4edaf5d1/)：Remote work, Inequality, and the Future of Coastal and Rural Economies in the UK   || |
 | 23    |19/04/2027 |FRY G.06        |TBC: [Sarah Lockwood](https://humanities.uct.ac.za/idcppa/contacts/sarah-lockwood)   || |
 | 24    |26/04/2027 |FRY G.13 *(Note this is on Wednesday 2-4pm)*|TBC: *HC x SES session*: [Wesley L Attewell](https://geog.hku.hk/w-attewell)   || |
 | TB2 AP    |03/05/2027 |FRY 2.41      |   || |
