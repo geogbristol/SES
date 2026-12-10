@@ -50,19 +50,19 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | TB2 PW    |11/01/2027 |      |   || |
 | 13    |18/01/2027 |FRY G.06        |   || |
 | 14    |25/01/2027 |FRY G.06        |*EiG x SES session*: [Ewan Woodley](https://experts.exeter.ac.uk/20718-ewan-woodley)   || |
-| 15    |01/02/2027 |FRY G.06        |TBC: Shadma Ahmed   || |
-| 16    |08/02/2027 |FRY G.06/Peel        |TBC: *SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2)   || |
+| 15    |01/02/2027 |FRY G.06        |*PGR session*: Shadma Ahmed & Zvikomborero Maziyanhanga  ||Y |
+| 16    |08/02/2027 |FRY G.06/Peel        |TBC: *SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2):Surfacing the Subsurface: Groundwater and the Making of Urban Resilience in African Cities   ||Y |
 | 17    |15/02/2027 |FRY G.06        |[Laurie Parsons](https://pure.royalholloway.ac.uk/en/persons/laurie-parsons/): [Climate Hegemony](https://press.lse.ac.uk/books/m/10.31389/lsepress.che)   || |
-| Consolidation week    |22/02/2027 |FRY G.06        |   || |
-| 19    |01/03/2027 |FRY G.06        |TBC: [Sthembiso Mkhize](https://www.bristol.ac.uk/people/person/Sthembiso-Mkhize-24bc7012-9345-441e-8a84-861b7f5e08f5/): Thinking urban, imagining rural: the making of measurable categories for sex, gender and sexuality in South African social surveys     || |
-| 20    |08/03/2027 |FRY G.06        |TBC: [Elia Apostolopoulou](https://profiles.imperial.ac.uk/e.apostolopoulou)   || |
-| 21    |15/03/2027 |FRY G.06       |   || |
+| Consolidation week    |22/02/2027 |FRY G.06        |   ||Y |
+| 19    |01/03/2027 |FRY G.06        |[Sthembiso Mkhize](https://www.bristol.ac.uk/people/person/Sthembiso-Mkhize-24bc7012-9345-441e-8a84-861b7f5e08f5/): Thinking urban, imagining rural: the making of measurable categories for sex, gender and sexuality in South African social surveys     ||Y |
+| 20    |08/03/2027 |FRY G.06        |  || |
+| 21    |15/03/2027 |FRY G.06  *(Note this is on Wednesday)*    |TBC:*+Lab x WaterF x SES session*: [Allison N. Grossman](https://liberalarts.tulane.edu/political-science/people/faculty-staff/allison-grossman?__cf_chl_rt_tk=CgnNczI4HC9MYImf0LBXo_6OgGWLGYM56pmi09p9aB6wHpe3ra7pQz6QO-iup3ReoUfeutxvuNJgvkQwo-as-aZI1RYWnEgAhxntpapnWnOncusOLq2iyMaPbupe9fjXSfgzpV6oy2h5i85m1YyXCJuFBiJGa9hgxQ)   || |
 | SV    |22/03/2027 |      |   || |
 | SV    |29/03/2027 |      |   || |
 | SV    |05/04/2027 |      |   || |
 | 22    |12/04/2027 |FRY G.06        |TBC: [Julie MacLeavy](https://www.bristol.ac.uk/person/Julie-MacLeavy-be768aa8-6763-4913-a366-0adf4edaf5d1/)：Remote work, Inequality, and the Future of Coastal and Rural Economies in the UK   || |
 | 23    |19/04/2027 |FRY G.06        |TBC: [Sarah Lockwood](https://humanities.uct.ac.za/idcppa/contacts/sarah-lockwood)   || |
 | 24    |26/04/2027 |FRY G.13 *(Note this is on Wednesday 2-4pm)*|TBC: *HC x SES session*: [Wesley L Attewell](https://geog.hku.hk/w-attewell)   || |
-| TB2 AP    |03/05/2027 |FRY 2.41      |   || |
+| TB2 AP    |03/05/2027 |FRY 2.41      |TBC: [Elia Apostolopoulou](https://profiles.imperial.ac.uk/e.apostolopoulou)    || |
 | TB2 AP    |10/05/2027 *(Note this is on Wednesday)*|FRY 2.41      |TBC: *SES x WF session*: [Stefan Ouma](https://www.wigeo.uni-bayreuth.de/en/team/stefan-ouma/index.php): Coloniality and Capital   || |
 | TB2 AP    |17/05/2027 |FRY 2.41      |   || |
