@@ -51,7 +51,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | 13    |18/01/2027 |FRY G.06        |   || |
 | 14    |25/01/2027 |FRY G.06        |*EiG x SES session*: [Ewan Woodley](https://experts.exeter.ac.uk/20718-ewan-woodley)   || |
 | 15    |01/02/2027 |FRY G.06        |*PGR session*: Shadma Ahmed & Zvikomborero Maziyanhanga  ||Y |
-| 16    |08/02/2027 |FRY G.06/Peel        |TBC: *SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2):Surfacing the Subsurface: Groundwater and the Making of Urban Resilience in African Cities   ||Y |
+| 16    |08/02/2027 |FRY G.06/Peel        |*SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2):Surfacing the Subsurface: Groundwater and the Making of Urban Resilience in African Cities   ||Y |
 | 17    |15/02/2027 |FRY G.06        |[Laurie Parsons](https://pure.royalholloway.ac.uk/en/persons/laurie-parsons/): [Climate Hegemony](https://press.lse.ac.uk/books/m/10.31389/lsepress.che)   || |
 | Consolidation week    |22/02/2027 |FRY G.06        |   ||Y |
 | 19    |01/03/2027 |FRY G.06        |[Sthembiso Mkhize](https://www.bristol.ac.uk/people/person/Sthembiso-Mkhize-24bc7012-9345-441e-8a84-861b7f5e08f5/): Thinking urban, imagining rural: the making of measurable categories for sex, gender and sexuality in South African social surveys     ||Y |
