@@ -65,4 +65,4 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | 24    |26/04/2027 |FRY G.13 *(Note this is on Wednesday 2-4pm)*|TBC: *HC x SES session*: [Wesley L Attewell](https://geog.hku.hk/w-attewell)   || |
 | TB2 AP    |03/05/2027 |FRY 2.41      |TBC: [Elia Apostolopoulou](https://profiles.imperial.ac.uk/e.apostolopoulou)    || |
 | TB2 AP    |10/05/2027 *(Note this is on Wednesday)*|FRY 2.41      |TBC: *SES x WF session*: [Stefan Ouma](https://www.wigeo.uni-bayreuth.de/en/team/stefan-ouma/index.php): Coloniality and Capital   || |
-| TB2 AP    |17/05/2027 |FRY 2.41      |   || |
+| TB2 AP    |17/05/2027 |FRY 2.41      |TBC: *PGR session*: [Matt Robbins](https://research-information.bris.ac.uk/en/persons/matthew-j-robbins/) & [Erin Rugland](https://www.bristol.ac.uk/people/person/Erin-Rugland-9ba5b9c2-9294-4c69-b57e-8ee64957a282/)   || |
