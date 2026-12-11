@@ -48,7 +48,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | Winter holidays    |28/12/2026 |      |   || |
 | Winter holidays    |04/01/2027 |      |   || |
 | TB2 PW    |11/01/2027 |      |   || |
-| 13    |18/01/2027 |FRY G.06        |   || |
+| 13    |18/01/2027 |FRY G.06        |TBC: *PGR session*: [Marguerite Coetzee](https://www.bristol.ac.uk/people/person/Marguerite-Coetzee-a277b5e7-ba65-4a44-af22-80b75850e828/): Unruly Molecules   || |
 | 14    |25/01/2027 |FRY G.06        |*EiG x SES session*: [Ewan Woodley](https://experts.exeter.ac.uk/20718-ewan-woodley)   || |
 | 15    |01/02/2027 |FRY G.06        |*PGR session*: Shadma Ahmed & Zvikomborero Maziyanhanga  ||Y |
 | 16    |08/02/2027 |FRY G.06/Peel        |*SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2): Surfacing the Subsurface: Groundwater and the Making of Urban Resilience in African Cities   ||Y |
