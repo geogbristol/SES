@@ -50,7 +50,7 @@ If you have a suggestion for a speaker (including yourself!), or a discussion to
 | TB2 PW    |11/01/2027 |      |   || |
 | 13    |18/01/2027 |FRY G.06        |TBC: *PGR session*: [Marguerite Coetzee](https://www.bristol.ac.uk/people/person/Marguerite-Coetzee-a277b5e7-ba65-4a44-af22-80b75850e828/): Unruly molecules: The cruel optimism of an industrial repositioning through Hydrogen in the Hunter Valley (NSW, Australia)   || |
 | 14    |25/01/2027 |FRY G.06        |*EiG x SES session*: [Ewan Woodley](https://experts.exeter.ac.uk/20718-ewan-woodley)   || |
-| 15    |01/02/2027 |FRY G.06        |*PGR session*: Shadma Ahmed & Zvikomborero Maziyanhanga:Living with Permanent Impermanence: Frictions of Time, Emotions and Citizenship among Zimbabwean Migrants in South Africa  ||Y |
+| 15    |01/02/2027 |FRY G.06        |*PGR session*: Shadma Ahmed & Zvikomborero Maziyanhanga: Living with Permanent Impermanence: Frictions of Time, Emotions and Citizenship among Zimbabwean Migrants in South Africa  ||Y |
 | 16    |08/02/2027 |FRY G.06/Peel        |*SES x WaterF session*: [Adrian Healy](https://profiles.cardiff.ac.uk/staff/healya2): Surfacing the Subsurface: Groundwater and the Making of Urban Resilience in African Cities   ||Y |
 | 17    |15/02/2027 |FRY G.06        |[Laurie Parsons](https://pure.royalholloway.ac.uk/en/persons/laurie-parsons/): [Climate Hegemony](https://press.lse.ac.uk/books/m/10.31389/lsepress.che)   ||Y |
 | Consolidation week    |22/02/2027 |FRY G.06        |   || |
